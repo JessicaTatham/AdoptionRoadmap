@@ -63,24 +63,29 @@ export default function Home() {
               your life. We made it shorter.
             </p>
 
-            <div className="mt-10 flex flex-wrap gap-4">
+            <div className="mt-10">
               <Link
                 href="/start"
-                className="inline-flex h-12 items-center rounded-full bg-teal-600 px-6 text-sm font-medium text-cream-50 transition hover:bg-teal-700"
+                className="inline-flex h-14 items-center rounded-full bg-teal-600 px-8 text-base font-medium text-cream-50 transition hover:bg-teal-700"
               >
                 Start the Pathway Finder
               </Link>
-              <Link
-                href="/guides"
-                className="inline-flex h-12 items-center rounded-full border border-warm-300 px-6 text-sm font-medium text-ink transition hover:bg-cream-100"
-              >
-                Browse guides
-              </Link>
             </div>
 
-            <p className="mt-6 text-sm text-warm-500">
+            <p className="mt-5 text-sm text-warm-500">
               Free. Takes about 15 minutes. We don&rsquo;t sell your
               information.
+            </p>
+
+            <p className="mt-6 text-sm text-warm-700">
+              Not ready?{" "}
+              <Link
+                href="/guides"
+                className="underline decoration-stone-400 underline-offset-4 hover:text-teal-600 hover:decoration-teal-600"
+              >
+                Browse the guides first
+              </Link>
+              .
             </p>
           </div>
         </section>
@@ -102,25 +107,35 @@ export default function Home() {
         </section>
 
         <section className="px-6 py-20 sm:py-24">
-          <div className="mx-auto max-w-3xl">
+          <div className="mx-auto max-w-4xl">
             <p className="text-xs uppercase tracking-[0.18em] text-terracotta-600">
               About
             </p>
-            <h2 className="mt-3 font-serif text-3xl tracking-tight text-ink sm:text-4xl">
-              Built by someone going through it.
-            </h2>
-            <p className="mt-6 text-lg leading-relaxed text-warm-700">
-              I&rsquo;m Jess. I started this because I spent six months trying
-              to figure out the adoption process and realized the information
-              was all out there, just scattered across thirty different sites.
-              This is the site I wish I&rsquo;d had.
-            </p>
-            <Link
-              href="/about"
-              className="mt-6 inline-block text-sm font-medium text-teal-600 hover:text-teal-700"
-            >
-              Read more about why this exists →
-            </Link>
+            <div className="mt-4 grid gap-10 sm:grid-cols-[180px_1fr] sm:items-center sm:gap-12">
+              <div className="flex aspect-square w-40 items-center justify-center overflow-hidden rounded-full bg-cream-200 sm:w-44">
+                <span className="font-serif text-6xl text-stone-400">J</span>
+              </div>
+              <div>
+                <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+                  Built by someone going through it.
+                </h2>
+                <p className="mt-5 text-lg leading-relaxed text-warm-700">
+                  I&rsquo;m Jess. I started this because I spent six months
+                  trying to figure out the adoption process and realized the
+                  information was all out there, just scattered across thirty
+                  different sites. This is the site I wish I&rsquo;d had.
+                </p>
+                <p className="mt-4 font-serif text-xl italic text-warm-700">
+                  — Jess
+                </p>
+                <Link
+                  href="/about"
+                  className="mt-5 inline-block text-sm font-medium text-teal-600 hover:text-teal-700"
+                >
+                  Read more about why this exists →
+                </Link>
+              </div>
+            </div>
           </div>
         </section>
 

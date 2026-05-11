@@ -10,9 +10,11 @@
   --color-warm-700: #4f4a42;
   --color-ink: #1f1b17;
 
-  --color-teal-500: #2a6660;
-  --color-teal-600: #1f4e4a;
-  --color-teal-700: #173b38;
+  --color-stone-400: #a89684;
+
+  --color-teal-500: #245a55;
+  --color-teal-600: #1a3d3a;
+  --color-teal-700: #112b29;
 
   --color-terracotta-400: #c88770;
   --color-terracotta-500: #b86e55;
@@ -26,6 +28,8 @@ body {
   background-color: var(--color-cream-50);
   color: var(--color-ink);
   font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
 }
 
 h1, h2, h3, h4, h5, h6 {
