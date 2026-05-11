@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { NewsletterForm } from "@/components/NewsletterForm";
 
 const paths = [
   {
@@ -325,29 +326,7 @@ export default function Home() {
               New guides, policy changes that affect adoption, and the
               occasional founder note. No spam, ever.
             </p>
-            <form
-              action="/api/subscribe"
-              method="POST"
-              className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-center"
-            >
-              <label htmlFor="email" className="sr-only">
-                Email address
-              </label>
-              <input
-                id="email"
-                name="email"
-                type="email"
-                required
-                placeholder="you@example.com"
-                className="h-12 w-full rounded-full border border-stone-400/60 bg-cream-50 px-5 text-ink placeholder:text-warm-500 focus:border-teal-600 focus:outline-none focus:ring-2 focus:ring-teal-600/20 sm:w-80"
-              />
-              <button
-                type="submit"
-                className="inline-flex h-12 items-center justify-center rounded-full bg-teal-600 px-6 text-sm font-medium text-cream-50 transition hover:bg-teal-700"
-              >
-                Subscribe
-              </button>
-            </form>
+            <NewsletterForm formId="home-newsletter-email" />
           </div>
         </section>
     </>
