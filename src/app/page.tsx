@@ -27,14 +27,6 @@ const paths = [
     blurb:
       "Adopting from another country. Far fewer countries are open than a decade ago.",
   },
-  {
-    href: "/paths/kinship",
-    name: "Kinship",
-    cost: "$0 – $5K",
-    timeline: "Variable",
-    blurb:
-      "Adopting a relative's child. Different legal process and a faster timeline.",
-  },
 ];
 
 const featuredGuides = [
@@ -99,17 +91,20 @@ export default function Home() {
       <SiteHeader />
 
       <main className="flex-1">
-        <section className="px-6 pb-14 pt-16 sm:pb-20 sm:pt-20">
+        <section className="px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
           <div className="mx-auto max-w-3xl">
-            <h1 className="font-serif text-5xl leading-[1.05] tracking-tight text-ink sm:text-6xl">
-              A clear path through adoption.
+            <h1 className="font-serif text-[2.75rem] leading-[1.1] tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
+              Adoption is one of the most overwhelming research projects of
+              your life.
             </h1>
-            <p className="mt-6 max-w-2xl text-xl leading-relaxed text-warm-700 sm:text-2xl">
-              Costs, timelines, and resources for every path — plus a free
-              15-minute finder that tells you which one fits your situation.
+            <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
+              We made one place that lays it all out. Real costs, real
+              timelines, and the rules where you live — for every path. Plus a
+              15-minute finder, when you&rsquo;re ready, to help you decide
+              what fits.
             </p>
 
-            <div className="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
+            <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
               <Link
                 href="/start"
                 className="inline-flex h-13 items-center rounded-full bg-terracotta-500 px-7 py-3 text-base font-medium text-cream-50 transition hover:bg-terracotta-600"
@@ -135,15 +130,15 @@ export default function Home() {
           <div className="mx-auto max-w-6xl">
             <div className="max-w-2xl">
               <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
-                Four paths to adoption.
+                Three paths to adoption.
               </h2>
               <p className="mt-4 text-lg text-warm-700">
-                Each one looks completely different in cost, timeline, and what
-                it asks of you. Here&rsquo;s how they compare.
+                They look nothing alike — in cost, in timeline, in what they
+                ask of you.
               </p>
             </div>
 
-            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {paths.map((path) => (
                 <Link
                   key={path.href}
@@ -176,18 +171,18 @@ export default function Home() {
             <div className="mt-12 rounded-lg border border-stone-400/40 bg-cream-50 px-6 py-6 sm:flex sm:items-center sm:justify-between sm:gap-8">
               <div>
                 <p className="font-serif text-lg text-ink">
-                  Not sure which fits?
+                  Not sure which one is right for you?
                 </p>
                 <p className="mt-1 text-warm-700">
-                  Take the 15-minute finder and we&rsquo;ll rank them for your
-                  situation.
+                  The finder takes about 15 minutes. It ranks the paths for
+                  your situation.
                 </p>
               </div>
               <Link
                 href="/start"
                 className="mt-4 inline-flex h-11 items-center rounded-full border border-ink px-5 text-sm font-medium text-ink transition hover:bg-ink hover:text-cream-50 sm:mt-0"
               >
-                Start the finder →
+                Take the finder →
               </Link>
             </div>
           </div>
@@ -196,12 +191,18 @@ export default function Home() {
         <section className="px-6 py-20 sm:py-24">
           <div className="mx-auto max-w-6xl">
             <div className="flex items-end justify-between gap-6">
-              <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
-                Read the guides.
-              </h2>
+              <div className="max-w-2xl">
+                <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+                  Long-form, regularly updated.
+                </h2>
+                <p className="mt-4 text-lg text-warm-700">
+                  Plain-language guides to the questions everyone asks first —
+                  and the ones nobody warns you about.
+                </p>
+              </div>
               <Link
                 href="/guides"
-                className="hidden text-sm font-medium text-teal-600 hover:text-teal-700 sm:inline"
+                className="hidden whitespace-nowrap text-sm font-medium text-teal-600 hover:text-teal-700 sm:inline"
               >
                 All guides →
               </Link>
@@ -252,7 +253,7 @@ export default function Home() {
             </div>
 
             <p className="mt-6 text-sm text-warm-500">
-              More states being added through 2026.{" "}
+              More states added regularly.{" "}
               <Link
                 href="/states"
                 className="underline decoration-stone-400 underline-offset-4 hover:text-ink hover:decoration-ink"
