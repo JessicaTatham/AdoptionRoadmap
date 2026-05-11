@@ -1,6 +1,4 @@
 import Link from "next/link";
-import { SiteFooter } from "@/components/SiteFooter";
-import { SiteHeader } from "@/components/SiteHeader";
 
 const paths = [
   {
@@ -88,10 +86,7 @@ const referenceLinks = [
 export default function Home() {
   return (
     <>
-      <SiteHeader />
-
-      <main className="flex-1">
-        <section className="px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
+      <section className="px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
           <div className="mx-auto max-w-3xl">
             <h1 className="font-serif text-[2.75rem] leading-[1.1] tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
               Adoption is one of the most overwhelming research projects of
@@ -355,9 +350,6 @@ export default function Home() {
             </form>
           </div>
         </section>
-      </main>
-
-      <SiteFooter />
     </>
   );
 }

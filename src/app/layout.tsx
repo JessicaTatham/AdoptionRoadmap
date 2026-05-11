@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Source_Serif_4 } from "next/font/google";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
 
 const inter = Inter({
@@ -15,9 +17,12 @@ const sourceSerif = Source_Serif_4({
 });
 
 export const metadata: Metadata = {
-  title: "Adoption Roadmap",
+  title: {
+    default: "Adoption Roadmap",
+    template: "%s · Adoption Roadmap",
+  },
   description:
-    "Find your path to adoption. Personalized to your situation. Free to start.",
+    "One place for adoption. Real costs, real timelines, and the rules in your state, for every path.",
 };
 
 export default function RootLayout({
@@ -30,7 +35,11 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${sourceSerif.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        <SiteHeader />
+        <main className="flex-1">{children}</main>
+        <SiteFooter />
+      </body>
     </html>
   );
 }
