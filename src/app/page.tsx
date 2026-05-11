@@ -1,65 +1,201 @@
-import Image from "next/image";
+import Link from "next/link";
+import { SiteFooter } from "@/components/SiteFooter";
+import { SiteHeader } from "@/components/SiteHeader";
+
+const featuredGuides = [
+  {
+    href: "/guides/how-much-does-adoption-cost",
+    title: "How much does adoption cost in 2026?",
+    blurb: "A complete breakdown by path — what's real, what's misleading.",
+  },
+  {
+    href: "/guides/foster-vs-private-adoption",
+    title: "Foster-to-adopt vs. private adoption",
+    blurb: "How they actually compare on cost, timeline, and what to expect.",
+  },
+  {
+    href: "/guides/adoption-tax-credit",
+    title: "The adoption tax credit, explained",
+    blurb: "How much you can actually get back, and what counts as a qualifying expense.",
+  },
+  {
+    href: "/guides/adoption-timelines",
+    title: "How long does adoption take?",
+    blurb: "Realistic timelines for every path — not the marketing version.",
+  },
+];
+
+const promises = [
+  {
+    title: "Your top adoption paths, ranked by fit",
+    body: "We compare every path against your situation — eligibility, finances, openness — and tell you which are realistic.",
+  },
+  {
+    title: "Real costs and timelines for each",
+    body: "Numbers based on actual families and state-level data, not agency brochures.",
+  },
+  {
+    title: "Specific next steps for your situation",
+    body: "Three concrete things to do this week. Not a 30-item checklist that paralyzes you.",
+  },
+  {
+    title: "Curated resources for your state",
+    body: "The agencies, support groups, and legal resources that matter where you live.",
+  },
+];
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+    <>
+      <SiteHeader />
+
+      <main className="flex-1">
+        <section className="px-6 pb-20 pt-20 sm:pb-28 sm:pt-28">
+          <div className="mx-auto max-w-3xl">
+            <h1 className="font-serif text-5xl leading-[1.05] tracking-tight text-ink sm:text-6xl">
+              Find your path to adoption.
+            </h1>
+            <p className="mt-6 text-xl text-warm-700 sm:text-2xl">
+              Personalized to your situation. Free to start.
+            </p>
+            <p className="mt-8 max-w-xl text-lg leading-relaxed text-warm-700">
+              Adoption is one of the most overwhelming research projects of
+              your life. We made it shorter.
+            </p>
+
+            <div className="mt-10 flex flex-wrap gap-4">
+              <Link
+                href="/start"
+                className="inline-flex h-12 items-center rounded-full bg-teal-600 px-6 text-sm font-medium text-cream-50 transition hover:bg-teal-700"
+              >
+                Start the Pathway Finder
+              </Link>
+              <Link
+                href="/guides"
+                className="inline-flex h-12 items-center rounded-full border border-warm-300 px-6 text-sm font-medium text-ink transition hover:bg-cream-100"
+              >
+                Browse guides
+              </Link>
+            </div>
+
+            <p className="mt-6 text-sm text-warm-500">
+              Free. Takes about 15 minutes. We don&rsquo;t sell your
+              information.
+            </p>
+          </div>
+        </section>
+
+        <section className="border-y border-warm-300/40 bg-cream-100 px-6 py-20">
+          <div className="mx-auto max-w-5xl">
+            <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+              What you&rsquo;ll get
+            </h2>
+            <div className="mt-12 grid gap-x-12 gap-y-10 sm:grid-cols-2">
+              {promises.map((item) => (
+                <div key={item.title}>
+                  <h3 className="font-serif text-xl text-ink">{item.title}</h3>
+                  <p className="mt-3 text-warm-700">{item.body}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="px-6 py-20 sm:py-24">
+          <div className="mx-auto max-w-3xl">
+            <p className="text-xs uppercase tracking-[0.18em] text-terracotta-600">
+              About
+            </p>
+            <h2 className="mt-3 font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+              Built by someone going through it.
+            </h2>
+            <p className="mt-6 text-lg leading-relaxed text-warm-700">
+              I&rsquo;m Jess. I started this because I spent six months trying
+              to figure out the adoption process and realized the information
+              was all out there, just scattered across thirty different sites.
+              This is the site I wish I&rsquo;d had.
+            </p>
+            <Link
+              href="/about"
+              className="mt-6 inline-block text-sm font-medium text-teal-600 hover:text-teal-700"
             >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
+              Read more about why this exists →
+            </Link>
+          </div>
+        </section>
+
+        <section className="border-t border-warm-300/40 bg-cream-100 px-6 py-20">
+          <div className="mx-auto max-w-5xl">
+            <div className="flex items-end justify-between gap-6">
+              <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+                Featured guides
+              </h2>
+              <Link
+                href="/guides"
+                className="hidden text-sm font-medium text-teal-600 hover:text-teal-700 sm:inline"
+              >
+                All guides →
+              </Link>
+            </div>
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {featuredGuides.map((guide) => (
+                <Link
+                  key={guide.href}
+                  href={guide.href}
+                  className="group flex h-full flex-col rounded-lg border border-warm-300/50 bg-cream-50 p-6 transition hover:border-teal-600/40 hover:shadow-sm"
+                >
+                  <p className="text-xs uppercase tracking-[0.18em] text-terracotta-600">
+                    Guide
+                  </p>
+                  <h3 className="mt-3 font-serif text-lg leading-snug text-ink">
+                    {guide.title}
+                  </h3>
+                  <p className="mt-3 text-sm text-warm-700">{guide.blurb}</p>
+                  <span className="mt-auto pt-5 text-sm font-medium text-teal-600 group-hover:text-teal-700">
+                    Read guide →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-teal-600 px-6 py-20 text-cream-50">
+          <div className="mx-auto max-w-2xl text-center">
+            <h2 className="font-serif text-3xl tracking-tight sm:text-4xl">
+              Not ready to start?
+            </h2>
+            <p className="mt-4 text-lg text-cream-100">
+              Get our free guide to the four adoption paths. One email, no spam.
+            </p>
+            <form
+              action="/api/subscribe"
+              method="POST"
+              className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-center"
             >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+              <label htmlFor="email" className="sr-only">
+                Email address
+              </label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                placeholder="you@example.com"
+                className="h-12 w-full rounded-full bg-cream-50 px-5 text-ink placeholder:text-warm-500 focus:outline-none focus:ring-2 focus:ring-cream-200 sm:w-80"
+              />
+              <button
+                type="submit"
+                className="inline-flex h-12 items-center justify-center rounded-full bg-terracotta-500 px-6 text-sm font-medium text-cream-50 transition hover:bg-terracotta-600"
+              >
+                Send it
+              </button>
+            </form>
+          </div>
+        </section>
       </main>
-    </div>
+
+      <SiteFooter />
+    </>
   );
 }
