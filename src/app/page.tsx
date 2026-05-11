@@ -17,7 +17,7 @@ const paths = [
     cost: "$30K – $60K",
     timeline: "1 – 4 years",
     blurb:
-      "Private adoption of a newborn through an agency or attorney. Most common path families consider first.",
+      "Private adoption of a newborn through an agency or attorney. The path most people picture when they think about adoption.",
   },
   {
     href: "/paths/international",
@@ -34,13 +34,13 @@ const featuredGuides = [
     href: "/guides/how-much-does-adoption-cost",
     title: "How much does adoption actually cost in 2026?",
     blurb:
-      "A complete breakdown by path — what's real, what's misleading, and where the hidden costs live.",
+      "Every path's real cost. Including what the agency brochures leave out.",
   },
   {
     href: "/guides/foster-vs-private-adoption",
     title: "Foster-to-adopt vs. private adoption",
     blurb:
-      "How they actually compare on cost, timeline, and what to expect from each.",
+      "Side by side on the things that actually matter. They are not interchangeable choices.",
   },
   {
     href: "/guides/adoption-tax-credit",
@@ -52,7 +52,7 @@ const featuredGuides = [
     href: "/guides/adoption-timelines",
     title: "How long does adoption take?",
     blurb:
-      "Realistic timelines for every path — not the marketing version.",
+      "Realistic timelines for every path. Not the marketing version.",
   },
 ];
 
@@ -71,7 +71,7 @@ const referenceLinks = [
   {
     href: "/glossary",
     title: "Glossary",
-    blurb: "Plain definitions for the 100+ terms you'll meet along the way.",
+    blurb: "Plain definitions for the 100+ terms you'll run into.",
   },
   {
     href: "/worksheets",
@@ -98,10 +98,9 @@ export default function Home() {
               your life.
             </h1>
             <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
-              We made one place that lays it all out. Real costs, real
-              timelines, and the rules where you live — for every path. Plus a
-              15-minute finder, when you&rsquo;re ready, to help you decide
-              what fits.
+              We made one place that lays it all out. Three paths. Real
+              numbers. The rules in your state. And a 15-minute finder for
+              when you&rsquo;re ready to start narrowing in.
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
@@ -109,7 +108,7 @@ export default function Home() {
                 href="/start"
                 className="inline-flex h-13 items-center rounded-full bg-terracotta-500 px-7 py-3 text-base font-medium text-cream-50 transition hover:bg-terracotta-600"
               >
-                Find your pathway — 15 min
+                Find your pathway
               </Link>
               <Link
                 href="/guides"
@@ -120,8 +119,8 @@ export default function Home() {
             </div>
 
             <p className="mt-5 text-sm text-warm-500">
-              Free. No agency will contact you. We don&rsquo;t sell your
-              information.
+              Free. Takes 15 minutes. No agency will contact you. We don&rsquo;t
+              sell your information.
             </p>
           </div>
         </section>
@@ -133,8 +132,8 @@ export default function Home() {
                 Three paths to adoption.
               </h2>
               <p className="mt-4 text-lg text-warm-700">
-                They look nothing alike — in cost, in timeline, in what they
-                ask of you.
+                They are not interchangeable. The difference between them can
+                mean tens of thousands of dollars and several years.
               </p>
             </div>
 
@@ -196,8 +195,8 @@ export default function Home() {
                   Long-form, regularly updated.
                 </h2>
                 <p className="mt-4 text-lg text-warm-700">
-                  Plain-language guides to the questions everyone asks first —
-                  and the ones nobody warns you about.
+                  Plain-language guides to the questions everyone asks first.
+                  And the ones nobody warns you about.
                 </p>
               </div>
               <Link
@@ -282,7 +281,7 @@ export default function Home() {
                   different sites. This is the site I wish I&rsquo;d had.
                 </p>
                 <p className="mt-4 font-serif text-xl italic text-warm-700">
-                  — Jess
+                  Jess
                 </p>
                 <Link
                   href="/about"
@@ -301,7 +300,7 @@ export default function Home() {
               Reference library.
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-warm-700">
-              For when you don&rsquo;t need to read a whole guide — just look
+              For when you don&rsquo;t need to read a whole guide. Just look
               something up.
             </p>
 
