@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-
-const LOOPS_URL = "https://app.loops.so/api/v1/contacts/create";
+import { addContactToLoops } from "@/lib/loops";
 
 export async function POST(req: Request) {
   let body: { email?: unknown };
@@ -18,29 +17,9 @@ export async function POST(req: Request) {
     );
   }
 
-  const apiKey = process.env.LOOPS_API_KEY;
-  if (!apiKey) {
-    console.error("LOOPS_API_KEY not set");
-    return NextResponse.json(
-      { error: "Signups are temporarily unavailable. Try again later." },
-      { status: 503 }
-    );
-  }
+  const result = await addContactToLoops(email, "adoptionroadmap.com newsletter");
 
-  const loopsRes = await fetch(LOOPS_URL, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${apiKey}`,
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      email,
-      source: "adoptionroadmap.com newsletter",
-      subscribed: true,
-    }),
-  });
-
-  if (loopsRes.ok || loopsRes.status === 409) {
+  if (result.ok) {
     return NextResponse.json({
       ok: true,
       message:
@@ -48,8 +27,13 @@ export async function POST(req: Request) {
     });
   }
 
-  const errorText = await loopsRes.text().catch(() => "");
-  console.error("Loops error", loopsRes.status, errorText);
+  if (result.status === 503) {
+    return NextResponse.json(
+      { error: "Signups are temporarily unavailable. Try again later." },
+      { status: 503 }
+    );
+  }
+
   return NextResponse.json(
     { error: "We couldn't add you to the list. Try again in a moment." },
     { status: 502 }
