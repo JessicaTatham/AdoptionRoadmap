@@ -14,6 +14,9 @@ export function SiteHeader() {
           <Link href="/guides" className="hover:text-ink">
             Guides
           </Link>
+          <Link href="/journal" className="hover:text-ink">
+            Journal
+          </Link>
           <Link href="/about" className="hover:text-ink">
             About
           </Link>
