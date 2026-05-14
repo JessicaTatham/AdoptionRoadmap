@@ -265,6 +265,12 @@ export default function Home() {
                   cta: "Find your path →",
                 },
                 {
+                  href: "/cost-calculator",
+                  title: "Cost Calculator",
+                  blurb: "Select your path and situation. Get a line-by-line cost estimate and your net cost after the tax credit and employer benefit.",
+                  cta: "Estimate your costs →",
+                },
+                {
                   href: "/grant-finder",
                   title: "Grant Finder",
                   blurb: "Tell us your situation. We'll find every adoption grant you qualify for and generate a personal statement draft for each one.",

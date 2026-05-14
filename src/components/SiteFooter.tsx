@@ -33,6 +33,7 @@ export function SiteFooter() {
               <p className="font-medium text-ink">Tools</p>
               <div className="space-y-1.5">
                 <Link href="/start" className="block text-warm-600 hover:text-ink">Pathway finder</Link>
+                <Link href="/cost-calculator" className="block text-warm-600 hover:text-ink">Cost calculator</Link>
                 <Link href="/grant-finder" className="block text-warm-600 hover:text-ink">Grant finder</Link>
                 <Link href="/profile-book" className="block text-warm-600 hover:text-ink">Profile book builder</Link>
               </div>
