@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { USMap } from "@/components/USMap";
 
 export const metadata: Metadata = {
   title: "Adoption by state",
@@ -7,57 +8,9 @@ export const metadata: Metadata = {
     "State-specific adoption laws, costs, and resources. What applies where you live.",
 };
 
-const states = [
-  { name: "Alabama", slug: "alabama" },
-  { name: "Alaska", slug: "alaska" },
-  { name: "Arizona", slug: "arizona" },
-  { name: "Arkansas", slug: "arkansas" },
-  { name: "California", slug: "california" },
-  { name: "Colorado", slug: "colorado" },
-  { name: "Connecticut", slug: "connecticut" },
-  { name: "Delaware", slug: "delaware" },
-  { name: "Florida", slug: "florida" },
-  { name: "Georgia", slug: "georgia" },
-  { name: "Hawaii", slug: "hawaii" },
-  { name: "Idaho", slug: "idaho" },
-  { name: "Illinois", slug: "illinois" },
-  { name: "Indiana", slug: "indiana" },
-  { name: "Iowa", slug: "iowa" },
-  { name: "Kansas", slug: "kansas" },
-  { name: "Kentucky", slug: "kentucky" },
-  { name: "Louisiana", slug: "louisiana" },
-  { name: "Maine", slug: "maine" },
-  { name: "Maryland", slug: "maryland" },
-  { name: "Massachusetts", slug: "massachusetts" },
-  { name: "Michigan", slug: "michigan" },
-  { name: "Minnesota", slug: "minnesota" },
-  { name: "Mississippi", slug: "mississippi" },
-  { name: "Missouri", slug: "missouri" },
-  { name: "Montana", slug: "montana" },
-  { name: "Nebraska", slug: "nebraska" },
-  { name: "Nevada", slug: "nevada" },
-  { name: "New Hampshire", slug: "new-hampshire" },
-  { name: "New Jersey", slug: "new-jersey" },
-  { name: "New Mexico", slug: "new-mexico" },
-  { name: "New York", slug: "new-york" },
-  { name: "North Carolina", slug: "north-carolina" },
-  { name: "North Dakota", slug: "north-dakota" },
-  { name: "Ohio", slug: "ohio" },
-  { name: "Oklahoma", slug: "oklahoma" },
-  { name: "Oregon", slug: "oregon" },
-  { name: "Pennsylvania", slug: "pennsylvania" },
-  { name: "Rhode Island", slug: "rhode-island" },
-  { name: "South Carolina", slug: "south-carolina" },
-  { name: "South Dakota", slug: "south-dakota" },
-  { name: "Tennessee", slug: "tennessee" },
-  { name: "Texas", slug: "texas" },
-  { name: "Utah", slug: "utah" },
-  { name: "Vermont", slug: "vermont" },
-  { name: "Virginia", slug: "virginia" },
-  { name: "Washington", slug: "washington" },
-  { name: "West Virginia", slug: "west-virginia" },
-  { name: "Wisconsin", slug: "wisconsin" },
-  { name: "Wyoming", slug: "wyoming" },
+const featuredStates = [
+  "California", "Texas", "Florida", "New York",
+  "Illinois", "Pennsylvania", "Ohio", "Georgia",
 ];
 
 export default function StatesPage() {
@@ -74,26 +27,67 @@ export default function StatesPage() {
             Adoption by state.
           </h1>
           <p className="mt-5 max-w-2xl text-xl leading-relaxed text-warm-700">
-            Laws, costs, and resources vary significantly from state to state.
-            Find what applies where you live.
+            Laws, costs, and resources vary significantly. Click your state to
+            find what applies where you live.
           </p>
         </div>
       </header>
 
-      <div className="mx-auto max-w-6xl px-6 py-16 sm:py-20">
-        <div className="grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-stone-400/30 sm:grid-cols-3 lg:grid-cols-4">
-          {states.map((state) => (
-            <Link
-              key={state.slug}
-              href={`/states/${state.slug}`}
-              className="bg-cream-50 px-5 py-4 text-base text-ink transition hover:bg-white hover:text-teal-700"
-            >
-              {state.name} →
-            </Link>
-          ))}
+      <div className="mx-auto max-w-6xl px-6 py-12 sm:py-16">
+        {/* Interactive map */}
+        <div className="overflow-hidden rounded-2xl border border-stone-200 bg-cream-50 p-4 sm:p-8">
+          <USMap />
         </div>
+
+        {/* Text grid fallback / popular states */}
+        <div className="mt-10">
+          <p className="text-sm font-medium text-warm-500 uppercase tracking-wide">
+            Most visited
+          </p>
+          <div className="mt-3 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-stone-400/30 sm:grid-cols-4">
+            {featuredStates.map((name) => (
+              <Link
+                key={name}
+                href={`/states/${name.toLowerCase().replace(/\s+/g, "-")}`}
+                className="bg-cream-50 px-5 py-4 text-base text-ink transition hover:bg-white hover:text-teal-700"
+              >
+                {name} →
+              </Link>
+            ))}
+          </div>
+        </div>
+
+        {/* All states */}
+        <div className="mt-10">
+          <p className="text-sm font-medium text-warm-500 uppercase tracking-wide">
+            All states
+          </p>
+          <div className="mt-3 grid grid-cols-2 gap-px overflow-hidden rounded-xl bg-stone-400/20 sm:grid-cols-3 lg:grid-cols-4">
+            {[
+              "Alabama","Alaska","Arizona","Arkansas","California","Colorado",
+              "Connecticut","Delaware","Florida","Georgia","Hawaii","Idaho",
+              "Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana",
+              "Maine","Maryland","Massachusetts","Michigan","Minnesota",
+              "Mississippi","Missouri","Montana","Nebraska","Nevada",
+              "New Hampshire","New Jersey","New Mexico","New York",
+              "North Carolina","North Dakota","Ohio","Oklahoma","Oregon",
+              "Pennsylvania","Rhode Island","South Carolina","South Dakota",
+              "Tennessee","Texas","Utah","Vermont","Virginia","Washington",
+              "West Virginia","Wisconsin","Wyoming",
+            ].map((name) => (
+              <Link
+                key={name}
+                href={`/states/${name.toLowerCase().replace(/\s+/g, "-")}`}
+                className="bg-white/60 px-4 py-3 text-sm text-ink transition hover:bg-white hover:text-teal-700"
+              >
+                {name}
+              </Link>
+            ))}
+          </div>
+        </div>
+
         <p className="mt-6 text-sm text-warm-500">
-          State pages are being built out. Check back regularly.
+          Individual state pages are being built out. Check back regularly.
         </p>
       </div>
     </>

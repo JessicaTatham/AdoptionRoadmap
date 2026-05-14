@@ -74,10 +74,8 @@ export default function TermsPage() {
         <section>
           <h2 className="font-serif text-xl text-ink">Contact</h2>
           <p className="mt-3 leading-relaxed">
-            Questions about these terms:{" "}
-            <a href="mailto:jectatham@gmail.com" className="font-medium text-teal-600 hover:text-teal-700">
-              jectatham@gmail.com
-            </a>
+            Questions about these terms can be sent via the{" "}
+            <a href="/contact" className="font-medium text-teal-600 hover:text-teal-700">contact page</a>.
           </p>
         </section>
       </div>

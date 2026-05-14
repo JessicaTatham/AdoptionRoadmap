@@ -23,21 +23,16 @@ export default function ContactPage() {
         <p>
           Questions about the site, suggestions for guides, corrections to
           something we got wrong, or just want to share where you are in the
-          process — reach out.
+          process.
         </p>
         <p>
-          Email is the best way:{" "}
-          <a
-            href="mailto:jectatham@gmail.com"
-            className="font-medium text-teal-600 underline decoration-teal-300 underline-offset-4 hover:text-teal-700"
-          >
-            jectatham@gmail.com
-          </a>
+          A contact form is coming. In the meantime, reach out through the
+          newsletter — reply to any email you receive and it lands directly with
+          us.
         </p>
         <p className="text-base text-warm-500">
-          This site is built by one person, so responses may take a few days.
           For urgent adoption questions, reach out to a licensed adoption
-          professional or attorney in your state — nothing here is legal advice.
+          professional or attorney in your state. Nothing here is legal advice.
         </p>
       </div>
     </div>

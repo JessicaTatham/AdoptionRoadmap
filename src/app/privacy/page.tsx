@@ -64,8 +64,8 @@ export default function PrivacyPage() {
           <p className="mt-3 leading-relaxed">
             Every newsletter email includes an unsubscribe link. You can also
             email{" "}
-            <a href="mailto:jectatham@gmail.com" className="font-medium text-teal-600 hover:text-teal-700">
-              jectatham@gmail.com
+            <a href="mailto:[contact via newsletter reply]" className="font-medium text-teal-600 hover:text-teal-700">
+              [contact via newsletter reply]
             </a>{" "}
             to be removed at any time.
           </p>
@@ -75,8 +75,8 @@ export default function PrivacyPage() {
           <h2 className="font-serif text-xl text-ink">Questions</h2>
           <p className="mt-3 leading-relaxed">
             Questions about how your data is handled:{" "}
-            <a href="mailto:jectatham@gmail.com" className="font-medium text-teal-600 hover:text-teal-700">
-              jectatham@gmail.com
+            <a href="mailto:[contact via newsletter reply]" className="font-medium text-teal-600 hover:text-teal-700">
+              [contact via newsletter reply]
             </a>
           </p>
         </section>
