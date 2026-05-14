@@ -26,7 +26,7 @@ export default function AboutPage() {
           I&rsquo;m Jess. I started researching adoption in the United States
           and hit every wall there is. Agency websites charging $50,000 to match
           you with a child. Government sites so dense with legal language that
-          you think you can figure it out yourself — and then you&rsquo;re five
+          you think you can figure it out yourself. Then you&rsquo;re five
           pages deep into uscis.gov and your brain is melting.
         </p>
         <p>
@@ -36,7 +36,7 @@ export default function AboutPage() {
           outright.
         </p>
         <p>
-          I&rsquo;m a dual citizen — South African and American — which opened
+          I&rsquo;m a dual citizen, South African and American, which opened
           a door that most people don&rsquo;t have. I&rsquo;m doing this in
           South Africa. I don&rsquo;t know yet if it&rsquo;s the right path,
           or exactly how it&rsquo;s going to go. But I&rsquo;m doing it, and
@@ -50,8 +50,8 @@ export default function AboutPage() {
           wish they&rsquo;d known.
         </p>
         <p>
-          I&rsquo;m writing it in real time — the guides are what I research,
-          the journal is what I live. I hope it helps.
+          I&rsquo;m writing it in real time. The guides are what I research.
+          The journal is what I live. I hope it helps.
         </p>
       </div>
 

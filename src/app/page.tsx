@@ -102,9 +102,9 @@ export default function Home() {
                   your life.
                 </h1>
                 <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
-                  We made one place that lays it all out. Three paths. Real
-                  numbers. The rules in your state. And a 15-minute finder for
-                  when you&rsquo;re ready to start narrowing in.
+                  Costs, timelines, the actual process, grants, what open
+                  adoption means in practice, and everything the agency brochures
+                  leave out. A roadmap for a process that needs one.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
