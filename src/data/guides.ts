@@ -2,119 +2,136 @@ export type GuideMeta = {
   slug: string;
   title: string;
   blurb: string;
-  readTime: string;
-  lastUpdated: string;
+  category: "money" | "process" | "paths" | "deeper";
+  image?: string;
+  imageAlt?: string;
 };
 
 export const guides: GuideMeta[] = [
+  // Money
   {
     slug: "how-much-does-adoption-cost",
-    title: "How much does adoption actually cost in 2026?",
-    blurb:
-      "Every path's real cost. Including what the agency brochures leave out.",
-    readTime: "8 min read",
-    lastUpdated: "May 2026",
+    title: "Adoption costs",
+    blurb: "Every path's real cost, broken down by line item. What the agency brochures leave out.",
+    category: "money",
+    image: "/images/heike-mintel-Os2WMpNWpfM-unsplash.jpg",
+    imageAlt: "Adult and baby hands",
   },
   {
-    slug: "adoption-timelines",
-    title: "Adoption timelines: how long each path actually takes",
-    blurb:
-      "Stage-by-stage timeline data for foster-to-adopt, domestic infant, and international adoption. Real numbers, not agency marketing.",
-    readTime: "18 min read",
-    lastUpdated: "May 2026",
+    slug: "adoption-tax-credit",
+    title: "The adoption tax credit",
+    blurb: "How much you get back, what qualifies, and what changed in 2025 — including the new partial refundability.",
+    category: "money",
+    image: "/images/liv-bruce-odIhQypCuUk-unsplash.jpg",
+    imageAlt: "Family hands together",
   },
   {
     slug: "adoption-grants",
-    title: "Adoption grants: who gives money, how much, and how to apply",
-    blurb:
-      "Every major adoption grant — eligibility, award amounts, deadlines, and direct application links.",
-    readTime: "10 min read",
-    lastUpdated: "May 2026",
+    title: "Adoption grants",
+    blurb: "Every major grant — eligibility, award amounts, application deadlines, and direct links to apply.",
+    category: "money",
+    image: "/images/rod-long-89bQBucvJdw-unsplash.jpg",
+    imageAlt: "Painted handprints with heart",
+  },
+  // Process
+  {
+    slug: "adoption-timelines",
+    title: "Adoption timelines",
+    blurb: "Stage-by-stage timelines for every path. How agencies count their averages, and why those numbers can mislead.",
+    category: "process",
+    image: "/images/daiga-ellaby-7edWO30e32k-unsplash.jpg",
+    imageAlt: "Parent and child boots on trail",
+  },
+  {
+    slug: "home-study",
+    title: "The home study",
+    blurb: "What it involves, what you will be asked, what the social worker is looking for, and what disqualifies people.",
+    category: "process",
+    image: "/images/kelli-mcclintock-wBgAVAGjzFg-unsplash.jpg",
+    imageAlt: "Child on parent's shoulders looking out",
+  },
+  {
+    slug: "how-foster-to-adopt-works",
+    title: "How foster-to-adopt works",
+    blurb: "The full process from first contact through finalization — what happens at each stage and what to expect.",
+    category: "process",
+    image: "/images/trym-nilsen-eXV-LsWfCOo-unsplash.jpg",
+    imageAlt: "Abandoned stuffed toy on pavement",
+  },
+  // Paths
+  {
+    slug: "foster-to-adopt-vs-domestic-infant",
+    title: "Foster-to-adopt vs. domestic infant",
+    blurb: "The children, the process, the money, and the emotional reality of each path — side by side.",
+    category: "paths",
+    image: "/images/charlein-gracia--Ux5mdMJNEA-unsplash.jpg",
+    imageAlt: "Three children sitting with backs turned",
+  },
+  {
+    slug: "single-parent-adoption",
+    title: "Single parent adoption",
+    blurb: "Every path, every legal requirement, the home study specifics, and the financial reality of adopting on one income.",
+    category: "paths",
+    image: "/images/dvir-adler-uSj_ce8vtyE-unsplash.jpg",
+    imageAlt: "Parent and child silhouette at beach sunset",
   },
   {
     slug: "how-international-adoption-works",
     title: "How international adoption works",
-    blurb:
-      "Country timelines, the dossier, USCIS filings, re-adoption, post-adoption reporting, and what to prepare for medically.",
-    readTime: "12 min read",
-    lastUpdated: "May 2026",
+    blurb: "Country timelines, the dossier, USCIS filings, re-adoption, post-adoption reporting, and what to prepare for medically.",
+    category: "paths",
+    image: "/images/kabita-darlami-dhHG-maSW9o-unsplash.jpg",
+    imageAlt: "Family walking together from behind",
   },
   {
     slug: "international-adoption-agencies",
-    title: "International adoption agencies: who to work with and how to apply",
-    blurb:
-      "Every active Hague-accredited agency by country, with first steps, fees where published, LGBTQ+ status, and red flags to know.",
-    readTime: "10 min read",
-    lastUpdated: "May 2026",
+    title: "International adoption agencies",
+    blurb: "Every active Hague-accredited agency by country, with first steps, published fees, LGBTQ+ status, and red flags.",
+    category: "paths",
+    image: "/images/luemen-rutkowski-ZWbBxZ6zTwM-unsplash.jpg",
+    imageAlt: "Parent holding baby in mountain meadow",
   },
+  // Deeper
   {
     slug: "international-adoption-special-needs",
-    title: "Adopting a child with special needs internationally",
-    blurb:
-      "What 'special needs' actually means, which conditions are common in which countries, how to find waiting children, and the preadoption medical review.",
-    readTime: "8 min read",
-    lastUpdated: "May 2026",
-  },
-  {
-    slug: "adoption-tax-credit",
-    title: "The adoption tax credit, explained",
-    blurb: "How much you can actually get back, what counts as a qualifying expense, how to claim it correctly, and what changed in 2025.",
-    readTime: "15 min read",
-    lastUpdated: "May 2026",
-  },
-  {
-    slug: "home-study",
-    title: "The adoption home study: what actually happens",
-    blurb: "What the home study involves, what you'll be asked, what they're looking for in your home, what disqualifies people, and how to be genuinely prepared.",
-    readTime: "18 min read",
-    lastUpdated: "May 2026",
-  },
-  {
-    slug: "single-parent-adoption",
-    title: "Single parent adoption: the complete guide",
-    blurb:
-      "Every path, every legal requirement, the home study differences, the financial reality, and the emotional truth that other guides skip — written for someone doing this alone.",
-    readTime: "25 min read",
-    lastUpdated: "May 2026",
-  },
-  {
-    slug: "foster-to-adopt-vs-domestic-infant",
-    title: "Foster-to-adopt vs. domestic infant adoption: a complete comparison",
-    blurb:
-      "Every meaningful difference between the two paths — the children, the process, the money, the emotional reality, and what families wish they'd known.",
-    readTime: "20 min read",
-    lastUpdated: "May 2026",
-  },
-  {
-    slug: "how-foster-to-adopt-works",
-    title: "How foster-to-adopt actually works",
-    blurb: "The full process, step by step — from first contact with an agency through finalization in court. What actually happens at each stage, and what to expect.",
-    readTime: "20 min read",
-    lastUpdated: "May 2026",
+    title: "Special needs adoption internationally",
+    blurb: "What the term means, which conditions are common by country, how to find waiting children, and the preadoption medical review.",
+    category: "deeper",
+    image: "/images/brina-blum-d-RwmHvHPPg-unsplash.jpg",
+    imageAlt: "Toddler with back turned among plants and books",
   },
   {
     slug: "open-adoption",
-    title: "Open adoption: what it actually means",
-    blurb:
-      "Most domestic infant adoptions are now open — but most families don't understand what they're committing to. Research on outcomes, the legal reality of agreements, what contact looks like at year 1 vs. year 10, what children need, and what to do when it gets complicated.",
-    readTime: "25 min read",
-    lastUpdated: "May 2026",
+    title: "Open adoption",
+    blurb: "What it looks like in practice, what the research shows, and what families wish they had understood before committing.",
+    category: "deeper",
+    image: "/images/aditi-gautam-6E0k2yNuk8c-unsplash.jpg",
+    imageAlt: "Two hands reaching toward each other",
   },
   {
     slug: "transracial-adoption",
-    title: "Transracial adoption: what families actually need to do",
-    blurb: "Not just an acknowledgment of responsibility — specific, practical guidance on hair care, building real community, racial identity work, and what adult transracial adoptees say mattered.",
-    readTime: "22 min read",
-    lastUpdated: "May 2026",
+    title: "Transracial adoption",
+    blurb: "Specific, practical guidance on hair care, building real community, racial identity work, and what adult transracial adoptees say mattered.",
+    category: "deeper",
+    image: "/images/sai-de-silva-httxBNGKapo-unsplash.jpg",
+    imageAlt: "Mother and child on city street",
   },
   {
     slug: "adoption-reading-list",
-    title: "What to read before and after you adopt",
-    blurb: "An annotated reading list that centers adoptee perspectives -- memoirs, research, children's books, podcasts, and communities. Curated and honest, not exhaustive.",
-    readTime: "12 min read",
-    lastUpdated: "May 2026",
+    title: "What to read",
+    blurb: "An annotated reading list centered on adoptee perspectives — memoirs, research, children's books, and communities.",
+    category: "deeper",
+    image: "/images/annika-marek-barta-fkrHmwlutwY-unsplash.jpg",
+    imageAlt: "Hands holding books that say spirit of adoption",
   },
 ];
+
+export const guidesByCategory = {
+  money:   guides.filter(g => g.category === "money"),
+  process: guides.filter(g => g.category === "process"),
+  paths:   guides.filter(g => g.category === "paths"),
+  deeper:  guides.filter(g => g.category === "deeper"),
+};
 
 export function getGuideBySlug(slug: string): GuideMeta | undefined {
   return guides.find((g) => g.slug === slug);

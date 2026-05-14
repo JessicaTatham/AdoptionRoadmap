@@ -39,7 +39,6 @@ export default function HowMuchGuide() {
             {guide.title}
           </h1>
           <p className="mt-6 text-sm text-warm-500">
-            {guide.readTime} · Last updated {guide.lastUpdated}
           </p>
         </div>
       </header>
