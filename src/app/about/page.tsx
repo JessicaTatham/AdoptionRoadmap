@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 export const metadata: Metadata = {
@@ -56,11 +57,7 @@ export default function AboutPage() {
       </div>
 
       <div className="mt-10 flex items-center gap-4">
-        <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-warm-200">
-          <span className="select-none font-serif text-3xl italic leading-none text-terracotta-500" style={{ transform: "translateY(2px)" }}>
-            J
-          </span>
-        </div>
+        <Image src="/logo-icon.png" alt="Adoption Roadmap" width={48} height={48} className="h-12 w-auto" />
         <div>
           <p className="font-serif text-lg italic text-warm-700">Jess</p>
           <p className="text-sm text-warm-500">Founder, Adoption Roadmap</p>

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export function SiteHeader() {
   return (
@@ -6,17 +7,16 @@ export function SiteHeader() {
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
         <Link
           href="/"
-          className="flex items-center gap-2.5 text-ink transition hover:opacity-80"
+          className="flex items-center gap-2.5 transition hover:opacity-80"
         >
-          <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white shadow-sm ring-1 ring-warm-200">
-            <span
-              className="select-none font-serif text-base italic leading-none text-terracotta-500"
-              style={{ transform: "translateY(1px)" }}
-            >
-              J
-            </span>
-          </span>
-          <span className="font-serif text-lg tracking-tight">
+          <Image
+            src="/logo-icon.png"
+            alt="Adoption Roadmap"
+            width={32}
+            height={32}
+            className="h-8 w-auto"
+          />
+          <span className="font-serif text-lg tracking-tight text-ink">
             Adoption Roadmap
           </span>
         </Link>

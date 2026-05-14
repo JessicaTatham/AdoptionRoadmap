@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export function SiteFooter() {
   return (
@@ -6,7 +7,10 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-6 py-12">
         <div className="flex flex-wrap items-start justify-between gap-10">
           <div className="max-w-xs">
-            <p className="font-serif text-lg text-ink">Adoption Roadmap</p>
+            <div className="flex items-center gap-2.5">
+              <Image src="/logo-icon.png" alt="" width={28} height={28} className="h-7 w-auto" />
+              <p className="font-serif text-lg text-ink">Adoption Roadmap</p>
+            </div>
             <p className="mt-2 text-sm text-warm-600">
               Costs, timelines, the actual process, and everything the agency
               brochures leave out.
