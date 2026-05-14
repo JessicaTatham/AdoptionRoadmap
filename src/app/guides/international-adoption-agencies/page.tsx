@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "International adoption agencies: who to work with and how to apply",
@@ -362,9 +364,16 @@ const redFlags = [
   },
 ];
 
+
+const SLUG = "international-adoption-agencies";
+const TITLE = "International adoption agencies";
+const SECTION = "Paths";
+
 export default function InternationalAdoptionAgenciesPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "international-adoption-agencies", title: "International adoption agencies", description: metadata?.description as string ?? "", section: "Paths" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "International adoption agencies", url: "https://adoptionroadmap.com/guides/international-adoption-agencies" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "What to read before and after you adopt",
@@ -169,9 +171,16 @@ const pictureBooks: PictureBook[] = [
   },
 ];
 
+
+const SLUG = "adoption-reading-list";
+const TITLE = "What to read";
+const SECTION = "Deeper";
+
 export default function AdoptionReadingListPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "adoption-reading-list", title: "What to read", description: metadata?.description as string ?? "", section: "Deeper" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "What to read", url: "https://adoptionroadmap.com/guides/adoption-reading-list" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Adoption grants: who gives money, how much, and how to apply",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "A complete guide to adoption grants — eligibility, award amounts, deadlines, and direct application links.",
 };
 
+
+const SLUG = "adoption-grants";
+const TITLE = "Adoption grants";
+const SECTION = "Money";
+
 export default function AdoptionGrantsPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "adoption-grants", title: "Adoption grants", description: metadata?.description as string ?? "", section: "Money" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Adoption grants", url: "https://adoptionroadmap.com/guides/adoption-grants" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

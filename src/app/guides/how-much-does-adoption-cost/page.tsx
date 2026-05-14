@@ -3,8 +3,11 @@ import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
 import { CostGuideTabs } from "@/components/CostGuideTabs";
 import { getGuideBySlug } from "@/data/guides";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 const SLUG = "how-much-does-adoption-cost";
+
 
 export async function generateMetadata(): Promise<Metadata> {
   const guide = getGuideBySlug(SLUG);
@@ -20,6 +23,8 @@ export default function HowMuchGuide() {
 
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "how-much-does-adoption-cost", title: "Adoption costs", description: guide?.blurb ?? "", section: "Money" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Adoption costs", url: "https://adoptionroadmap.com/guides/how-much-does-adoption-cost" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

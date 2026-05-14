@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Adoption timelines: how long each path actually takes",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "Stage-by-stage timeline data for foster-to-adopt, domestic infant, and international adoption. Real numbers from AFCARS, Creating a Family surveys, and State Department reports — not agency marketing.",
 };
 
+
+const SLUG = "adoption-timelines";
+const TITLE = "Adoption timelines";
+const SECTION = "Process";
+
 export default function AdoptionTimelinesPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "adoption-timelines", title: "Adoption timelines", description: metadata?.description as string ?? "", section: "Process" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Adoption timelines", url: "https://adoptionroadmap.com/guides/adoption-timelines" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

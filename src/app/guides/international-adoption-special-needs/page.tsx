@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Adopting a child with special needs internationally",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "What 'special needs' actually means, which conditions are common in which countries, how to find waiting children, and the preadoption medical review.",
 };
 
+
+const SLUG = "international-adoption-special-needs";
+const TITLE = "Special needs adoption internationally";
+const SECTION = "Deeper";
+
 export default function InternationalSpecialNeedsPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "international-adoption-special-needs", title: "Special needs adoption internationally", description: metadata?.description as string ?? "", section: "Deeper" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Special needs adoption internationally", url: "https://adoptionroadmap.com/guides/international-adoption-special-needs" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

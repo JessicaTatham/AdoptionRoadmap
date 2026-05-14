@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Open adoption: what it actually means, what research shows, and what to expect",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "Most domestic infant adoptions are now open — but most families don't understand what they're committing to. A research-grounded guide covering agreements, contact in practice, what children need, and what to do when it gets complicated.",
 };
 
+
+const SLUG = "open-adoption";
+const TITLE = "Open adoption";
+const SECTION = "Deeper";
+
 export default function OpenAdoptionPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "open-adoption", title: "Open adoption", description: metadata?.description as string ?? "", section: "Deeper" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Open adoption", url: "https://adoptionroadmap.com/guides/open-adoption" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

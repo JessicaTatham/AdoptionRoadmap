@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "The adoption home study: what actually happens",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "What the home study involves, what you'll be asked, what they're looking for in your home, what disqualifies people, and how to be genuinely prepared.",
 };
 
+
+const SLUG = "home-study";
+const TITLE = "The home study";
+const SECTION = "Process";
+
 export default function HomeStudyPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "home-study", title: "The home study", description: metadata?.description as string ?? "", section: "Process" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "The home study", url: "https://adoptionroadmap.com/guides/home-study" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

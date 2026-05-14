@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Single parent adoption: the complete guide",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "Every path, every legal requirement, the home study differences, the financial reality, and the emotional truth that other guides skip — written for someone doing this alone.",
 };
 
+
+const SLUG = "single-parent-adoption";
+const TITLE = "Single parent adoption";
+const SECTION = "Paths";
+
 export default function SingleParentAdoptionPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "single-parent-adoption", title: "Single parent adoption", description: metadata?.description as string ?? "", section: "Paths" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Single parent adoption", url: "https://adoptionroadmap.com/guides/single-parent-adoption" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

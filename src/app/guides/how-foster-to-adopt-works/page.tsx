@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "How foster-to-adopt actually works",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "The full process, step by step — from first contact with an agency through finalization in court. What actually happens at each stage, and what to expect.",
 };
 
+
+const SLUG = "how-foster-to-adopt-works";
+const TITLE = "How foster-to-adopt works";
+const SECTION = "Process";
+
 export default function HowFosterToAdoptWorksPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "how-foster-to-adopt-works", title: "How foster-to-adopt works", description: metadata?.description as string ?? "", section: "Process" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "How foster-to-adopt works", url: "https://adoptionroadmap.com/guides/how-foster-to-adopt-works" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

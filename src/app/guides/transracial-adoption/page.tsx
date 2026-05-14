@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Transracial adoption: what families actually need to do",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "Not just an acknowledgment of responsibility — specific, practical guidance on hair care, building real community, racial identity work, and what adult transracial adoptees say mattered.",
 };
 
+
+const SLUG = "transracial-adoption";
+const TITLE = "Transracial adoption";
+const SECTION = "Deeper";
+
 export default function TransracialAdoptionPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "transracial-adoption", title: "Transracial adoption", description: metadata?.description as string ?? "", section: "Deeper" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Transracial adoption", url: "https://adoptionroadmap.com/guides/transracial-adoption" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

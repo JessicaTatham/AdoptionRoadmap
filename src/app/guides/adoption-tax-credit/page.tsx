@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "The adoption tax credit, explained",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "How much you get back, what counts as a qualifying expense, how to claim it correctly, and what changed in 2025.",
 };
 
+
+const SLUG = "adoption-tax-credit";
+const TITLE = "The adoption tax credit";
+const SECTION = "Money";
+
 export default function AdoptionTaxCreditPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "adoption-tax-credit", title: "The adoption tax credit", description: metadata?.description as string ?? "", section: "Money" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "The adoption tax credit", url: "https://adoptionroadmap.com/guides/adoption-tax-credit" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">

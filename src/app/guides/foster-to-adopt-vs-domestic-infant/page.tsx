@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, articleSchema, breadcrumbSchema } from "@/components/JsonLd";
+
 
 export const metadata: Metadata = {
   title: "Foster-to-adopt vs. domestic infant adoption: a complete comparison",
@@ -8,9 +10,16 @@ export const metadata: Metadata = {
     "Every meaningful difference between foster-to-adopt and private domestic infant adoption — the children, the process, the money, and what families wish they'd known.",
 };
 
+
+const SLUG = "foster-to-adopt-vs-domestic-infant";
+const TITLE = "Foster-to-adopt vs. domestic infant";
+const SECTION = "Paths";
+
 export default function FosterVsDomesticPage() {
   return (
     <article>
+      <JsonLd data={articleSchema({ slug: "foster-to-adopt-vs-domestic-infant", title: "Foster-to-adopt vs. domestic infant", description: metadata?.description as string ?? "", section: "Paths" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "Home", url: "https://adoptionroadmap.com" }, { name: "Guides", url: "https://adoptionroadmap.com/guides" }, { name: "Foster-to-adopt vs. domestic infant", url: "https://adoptionroadmap.com/guides/foster-to-adopt-vs-domestic-infant" }])} />
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
         <div className="mx-auto max-w-3xl">
           <nav className="text-sm text-warm-500">
