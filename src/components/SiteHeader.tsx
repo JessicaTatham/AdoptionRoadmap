@@ -29,6 +29,12 @@ export function SiteHeader() {
             Guides
           </Link>
           <Link
+            href="/profile-book"
+            className="rounded-full px-4 py-2 text-sm text-warm-700 transition hover:bg-cream-200 hover:text-ink"
+          >
+            Profile Book
+          </Link>
+          <Link
             href="/journal"
             className="rounded-full px-4 py-2 text-sm text-warm-700 transition hover:bg-cream-200 hover:text-ink"
           >

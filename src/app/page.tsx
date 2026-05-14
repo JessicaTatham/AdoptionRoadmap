@@ -206,6 +206,54 @@ export default function Home() {
 
         <section className="px-6 py-20 sm:py-24">
           <div className="mx-auto max-w-6xl">
+            <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
+              Tools.
+            </h2>
+            <p className="mt-4 text-lg text-warm-700">
+              Built to help you make decisions, find money, and get the
+              paperwork done.
+            </p>
+            <div className="mt-10 grid gap-5 sm:grid-cols-3">
+              {[
+                {
+                  href: "/start",
+                  title: "Pathway Finder",
+                  blurb: "Answer 10 questions. Get a ranked recommendation for which adoption path fits your situation, finances, and timeline.",
+                  cta: "Find your path →",
+                },
+                {
+                  href: "/grant-finder",
+                  title: "Grant Finder",
+                  blurb: "Tell us your situation. We'll find every adoption grant you qualify for and generate a personal statement draft for each one.",
+                  cta: "Find your grants →",
+                },
+                {
+                  href: "/profile-book",
+                  title: "Profile Book Builder",
+                  blurb: "Write your sections, upload your photos, choose your layout, and download a print-ready PDF. The book birth mothers read when choosing a family.",
+                  cta: "Build your book →",
+                },
+              ].map((tool) => (
+                <Link
+                  key={tool.href}
+                  href={tool.href}
+                  className="group flex flex-col rounded-xl border border-stone-400/40 bg-white p-6 transition duration-200 hover:-translate-y-0.5 hover:shadow-md"
+                >
+                  <h3 className="font-serif text-xl text-ink">{tool.title}</h3>
+                  <p className="mt-3 flex-1 text-sm leading-relaxed text-warm-700">
+                    {tool.blurb}
+                  </p>
+                  <span className="mt-5 text-sm font-medium text-teal-600 transition group-hover:text-teal-700">
+                    {tool.cta}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="px-6 py-20 sm:py-24">
+          <div className="mx-auto max-w-6xl">
             <div className="flex items-end justify-between gap-6">
               <div className="max-w-2xl">
                 <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
