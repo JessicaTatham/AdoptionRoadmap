@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 const paths = [
@@ -9,6 +10,8 @@ const paths = [
     timeline: "1 – 3 years",
     blurb:
       "Adopting from foster care, often older children or sibling groups. Lowest cost, highest need.",
+    image: "/images/daiga-ellaby-7edWO30e32k-unsplash.jpg",
+    imageAlt: "Parent and child walking together",
   },
   {
     href: "/paths/domestic-infant",
@@ -17,6 +20,8 @@ const paths = [
     timeline: "1 – 4 years",
     blurb:
       "Private adoption of a newborn through an agency or attorney. The path most people picture when they think about adoption.",
+    image: "/images/aditya-romansa-5zp0jym2w9M-unsplash.jpg",
+    imageAlt: "Newborn hand held by parent",
   },
   {
     href: "/paths/international",
@@ -25,6 +30,8 @@ const paths = [
     timeline: "2 – 5 years",
     blurb:
       "Adopting from another country. Far fewer countries are open than a decade ago.",
+    image: "/images/luemen-rutkowski-ZWbBxZ6zTwM-unsplash.jpg",
+    imageAlt: "Parent holding child in mountain meadow",
   },
 ];
 
@@ -36,7 +43,7 @@ const featuredGuides = [
       "Every path's real cost. Including what the agency brochures leave out.",
   },
   {
-    href: "/guides/foster-vs-private-adoption",
+    href: "/guides/foster-to-adopt-vs-domestic-infant",
     title: "Foster-to-adopt vs. private adoption",
     blurb:
       "Side by side on the things that actually matter. They are not interchangeable choices.",
@@ -87,37 +94,52 @@ const referenceLinks = [
 export default function Home() {
   return (
     <>
-      <section className="px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
-          <div className="mx-auto max-w-3xl">
-            <h1 className="font-serif text-[2.75rem] leading-[1.1] tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
-              Adoption is one of the most overwhelming research projects of
-              your life.
-            </h1>
-            <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
-              We made one place that lays it all out. Three paths. Real
-              numbers. The rules in your state. And a 15-minute finder for
-              when you&rsquo;re ready to start narrowing in.
-            </p>
+      <section className="overflow-hidden px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
+          <div className="mx-auto max-w-7xl">
+            <div className="grid items-center gap-12 lg:grid-cols-[1fr_480px] lg:gap-16">
+              <div>
+                <h1 className="font-serif text-[2.75rem] leading-[1.1] tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
+                  Adoption is one of the most overwhelming research projects of
+                  your life.
+                </h1>
+                <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
+                  We made one place that lays it all out. Three paths. Real
+                  numbers. The rules in your state. And a 15-minute finder for
+                  when you&rsquo;re ready to start narrowing in.
+                </p>
 
-            <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
-              <Link
-                href="/start"
-                className="inline-flex h-13 items-center rounded-full bg-terracotta-500 px-7 py-3 text-base font-medium text-cream-50 transition hover:bg-terracotta-600"
-              >
-                Find your pathway
-              </Link>
-              <Link
-                href="/guides"
-                className="text-base text-warm-700 underline decoration-stone-400 underline-offset-4 transition hover:text-ink hover:decoration-ink"
-              >
-                Or start with the guides
-              </Link>
+                <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
+                  <Link
+                    href="/start"
+                    className="inline-flex h-13 items-center rounded-full bg-terracotta-500 px-7 py-3 text-base font-medium text-cream-50 transition hover:bg-terracotta-600"
+                  >
+                    Find your pathway
+                  </Link>
+                  <Link
+                    href="/guides"
+                    className="text-base text-warm-700 underline decoration-stone-400 underline-offset-4 transition hover:text-ink hover:decoration-ink"
+                  >
+                    Or start with the guides
+                  </Link>
+                </div>
+
+                <p className="mt-5 text-sm text-warm-500">
+                  Free. Takes 15 minutes. No agency will contact you. We don&rsquo;t
+                  sell your information.
+                </p>
+              </div>
+
+              <div className="relative hidden h-[480px] overflow-hidden rounded-2xl lg:block">
+                <Image
+                  src="/images/ta-focando-LOuffSFpWQI-unsplash.jpg"
+                  alt="Family silhouette at golden sunset"
+                  fill
+                  priority
+                  className="object-cover"
+                  sizes="480px"
+                />
+              </div>
             </div>
-
-            <p className="mt-5 text-sm text-warm-500">
-              Free. Takes 15 minutes. No agency will contact you. We don&rsquo;t
-              sell your information.
-            </p>
           </div>
         </section>
 
@@ -138,27 +160,38 @@ export default function Home() {
                 <Link
                   key={path.href}
                   href={path.href}
-                  className="group flex h-full flex-col border-t-2 border-ink bg-cream-50 p-6 transition hover:border-teal-600 hover:bg-white"
+                  className="group flex h-full flex-col overflow-hidden rounded-xl bg-cream-50 shadow-sm transition duration-200 hover:-translate-y-1 hover:shadow-md"
                 >
-                  <h3 className="font-serif text-2xl leading-tight text-ink">
-                    {path.name}
-                  </h3>
-                  <dl className="mt-5 space-y-2 text-sm">
-                    <div className="flex justify-between border-b border-stone-400/40 pb-2">
-                      <dt className="text-warm-500">Cost</dt>
-                      <dd className="font-medium text-ink">{path.cost}</dd>
-                    </div>
-                    <div className="flex justify-between border-b border-stone-400/40 pb-2">
-                      <dt className="text-warm-500">Timeline</dt>
-                      <dd className="font-medium text-ink">{path.timeline}</dd>
-                    </div>
-                  </dl>
-                  <p className="mt-5 text-sm leading-relaxed text-warm-700">
-                    {path.blurb}
-                  </p>
-                  <span className="mt-auto pt-6 text-sm font-medium text-teal-600 transition group-hover:text-teal-700">
-                    Read about this path →
-                  </span>
+                  <div className="relative h-44 overflow-hidden">
+                    <Image
+                      src={path.image}
+                      alt={path.imageAlt}
+                      fill
+                      className="object-cover transition duration-300 group-hover:scale-105"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col p-6">
+                    <h3 className="font-serif text-2xl leading-tight text-ink">
+                      {path.name}
+                    </h3>
+                    <dl className="mt-4 space-y-2 text-sm">
+                      <div className="flex justify-between border-b border-stone-400/40 pb-2">
+                        <dt className="text-warm-500">Cost</dt>
+                        <dd className="font-medium text-ink">{path.cost}</dd>
+                      </div>
+                      <div className="flex justify-between border-b border-stone-400/40 pb-2">
+                        <dt className="text-warm-500">Timeline</dt>
+                        <dd className="font-medium text-ink">{path.timeline}</dd>
+                      </div>
+                    </dl>
+                    <p className="mt-4 text-sm leading-relaxed text-warm-700">
+                      {path.blurb}
+                    </p>
+                    <span className="mt-auto pt-5 text-sm font-medium text-teal-600 transition group-hover:text-teal-700">
+                      Read about this path →
+                    </span>
+                  </div>
                 </Link>
               ))}
             </div>
@@ -263,8 +296,13 @@ export default function Home() {
         <section className="px-6 py-20 sm:py-24">
           <div className="mx-auto max-w-4xl">
             <div className="grid gap-10 sm:grid-cols-[180px_1fr] sm:items-center sm:gap-12">
-              <div className="flex aspect-square w-40 items-center justify-center overflow-hidden rounded-full bg-cream-200 sm:w-44">
-                <span className="font-serif text-6xl text-stone-400">J</span>
+              <div className="flex aspect-square w-40 shrink-0 items-center justify-center rounded-full bg-white shadow-md ring-1 ring-warm-200 sm:w-44">
+                <span
+                  className="select-none font-serif text-8xl italic leading-none text-terracotta-500"
+                  style={{ transform: "translateY(3px)" }}
+                >
+                  J
+                </span>
               </div>
               <div>
                 <h2 className="font-serif text-3xl tracking-tight text-ink sm:text-4xl">
