@@ -1,6 +1,48 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { NewsletterForm } from "@/components/NewsletterForm";
+import { JsonLd, faqSchema } from "@/components/JsonLd";
+
+export const metadata: Metadata = {
+  title: "Adoption Roadmap — Adoption doesn't come with a map. We made one.",
+  description:
+    "Every path to adoption explained — foster-to-adopt, domestic infant, and international. Real costs, timelines, grants, the home study, and everything agencies leave out.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    title: "Adoption Roadmap",
+    description: "Every path to adoption explained. Real costs, timelines, grants, the home study, and everything agencies leave out.",
+    url: "/",
+    type: "website",
+  },
+};
+
+const homepageFaq = faqSchema([
+  {
+    q: "How much does adoption cost?",
+    a: "Foster-to-adopt through the state costs $0 to $2,500 for most families. Domestic infant adoption through an agency costs $25,000 to $85,000. International adoption costs $21,000 to $60,000 depending on the country, not including travel.",
+  },
+  {
+    q: "How long does adoption take?",
+    a: "Foster-to-adopt typically takes 1 to 3 years from application through finalization. Domestic infant adoption takes 1 to 4 years depending on your agency and openness profile. International adoption takes 2 to 5 years.",
+  },
+  {
+    q: "What is the adoption tax credit in 2025?",
+    a: "The federal adoption tax credit is $17,280 per child in 2025. For the first time, up to $5,000 of it is refundable — meaning families who owe less than $5,000 in taxes receive the difference as a cash refund.",
+  },
+  {
+    q: "Can single people adopt?",
+    a: "Yes. Single people can adopt in all 50 states through every path — foster care, domestic infant, and many international programs. Some international programs, including India, Colombia, and South Africa, specifically accept single applicants.",
+  },
+  {
+    q: "What is a home study for adoption?",
+    a: "A home study is a formal assessment of prospective adoptive parents conducted by a licensed social worker. It includes background checks, interviews, a home visit, and a written report. It's required for all adoptions and typically takes 3 to 6 months.",
+  },
+  {
+    q: "What adoption grants are available?",
+    a: "Major adoption grants include Gift of Adoption (up to $15,000), Help Us Adopt (up to $30,000), A Child Waits Foundation (up to $8,000), and Show Hope ($8,000 to $12,000 for Christian families). The Grant Finder tool on this site identifies which grants you qualify for and generates application drafts.",
+  },
+]);
 
 const paths = [
   {
@@ -94,6 +136,7 @@ const referenceLinks = [
 export default function Home() {
   return (
     <>
+      <JsonLd data={homepageFaq} />
       <section className="px-6 pb-16 pt-20 sm:pb-24 sm:pt-32">
           <div className="mx-auto max-w-6xl">
             <div>

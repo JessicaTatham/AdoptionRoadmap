@@ -5,7 +5,7 @@ import { NewsletterForm } from "@/components/NewsletterForm";
 export const metadata: Metadata = {
   title: "The adoption tax credit, explained",
   description:
-    "How much you can actually get back, what counts as a qualifying expense, how to claim it correctly, and what changed in 2025.",
+    "How much you get back, what counts as a qualifying expense, how to claim it correctly, and what changed in 2025.",
 };
 
 export default function AdoptionTaxCreditPage() {

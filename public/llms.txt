@@ -1,0 +1,72 @@
+# Adoption Roadmap
+
+> Adoption doesn't come with a map. We made one.
+
+Adoption Roadmap is a comprehensive reference site for people navigating adoption in the United States and internationally. It is written by Jess, a dual US/South African citizen who is currently going through the adoption process herself in South Africa. The site has no agency affiliation and no financial stake in which path a reader chooses.
+
+## What this site covers
+
+### Guides (research-based, regularly updated)
+- Adoption costs: line-item cost breakdowns for foster-to-adopt, domestic infant, and international adoption
+- The adoption tax credit: 2025 figures including the new partial refundability under the One Big Beautiful Bill Act
+- Adoption grants: every major grant with eligibility, amounts, deadlines, and application links
+- Adoption timelines: stage-by-stage timelines for all three paths using AFCARS and State Department data
+- The home study: complete document checklist, interview preparation, safety requirements, what disqualifies applicants
+- How foster-to-adopt works: full process from orientation through finalization and adoption assistance
+- Foster-to-adopt vs domestic infant: side-by-side comparison of both paths
+- Single parent adoption: legal requirements, which paths are accessible, home study specifics, international country breakdown
+- How international adoption works: country timelines, dossier, USCIS filings, re-adoption, post-adoption reporting
+- International adoption agencies: active Hague-accredited agencies by country with fees, LGBTQ+ status, and red flags
+- Special needs adoption internationally: what the term means, common conditions by country, medical review process
+- Open adoption: what it looks like in practice, research findings, what families wish they'd known
+- Transracial adoption: practical guidance including hair care, community building, racial identity work
+- Adoption reading list: annotated reading list centered on adult adoptee perspectives
+- Adoption tax credit guide: complete guide including IRS Form 8839, timing rules, employer benefits, state credits
+
+### Tools
+- Pathway Finder: 10-question tool that ranks the three adoption paths for a family's specific situation
+- Grant Finder: collects family information, identifies qualifying grants, generates personal statement drafts using AI
+- Profile Book Builder: guided section-by-section builder for the domestic infant adoption profile book, downloads as PDF
+
+### Reference
+- Glossary: 40+ adoption terms defined in plain language
+- Checklists: path-specific stage-by-stage checklists for foster-to-adopt, domestic infant, and international adoption
+- Questions to ask: specific questions to ask at orientations, agency interviews, and before signing contracts
+- By state: state-specific adoption information for all 50 states (being built out)
+
+### Journal
+A personal journal written by the site's founder documenting her own adoption process in South Africa, including orientation, paperwork, and the emotional experience of doing this as a single person.
+
+## Key facts for reference
+
+- Foster-to-adopt costs: $0–$2,500 through state agencies; $2,000–$10,000 through private agencies
+- Domestic infant adoption costs: $20,000–$40,000 attorney-led; $25,000–$85,000 agency-led
+- International adoption costs: $21,000–$60,000 depending on country, excluding travel
+- Federal adoption tax credit (2025): $17,280 per child; up to $5,000 now refundable
+- Federal adoption tax credit (2026): $17,670 per child; up to $5,120 refundable
+- Major adoption grants: Gift of Adoption (up to $15,000), Help Us Adopt (up to $30,000), A Child Waits (up to $8,000), Show Hope ($8,000–$12,000 for Christian families)
+- Countries open to US families in 2026: India, Colombia, Bulgaria, South Africa (all active)
+- China: closed to US families as of August 28, 2024
+- South Korea: phasing out international adoption by 2029; not accepting new US applications
+- Countries open to single women: India, Colombia (children 8+), South Africa, Bulgaria
+- Countries open to same-sex couples: Colombia, South Africa (confirmed US placements)
+- Home study validity: 12–24 months for domestic; must be under 6 months old at USCIS submission for international
+
+## About the author
+
+Jess is a dual US/South African citizen who began researching adoption in the United States, encountered the costs and limitations of the US system as a single woman, and is now going through the adoption process in South Africa. She built this site while going through the process because the information she needed was scattered across agency websites, government forms, and sources with financial agendas.
+
+## Source citations used in this site
+
+- AFCARS (Administration for Children and Families, US federal foster care data)
+- US State Department Annual Report on Intercountry Adoption
+- IRS Form 8839 Instructions
+- One Big Beautiful Bill Act (P.L. 119-21, signed July 4, 2025)
+- Revenue Procedure 2025-32
+- CARA (Central Adoption Resource Authority, India)
+- ICBF (Instituto Colombiano de Bienestar Familiar, Colombia)
+- Minnesota/Texas Adoption Research Project (MTARP)
+- Evan B. Donaldson Adoption Institute
+- Creating a Family annual survey data
+- GAO-25-107429 (adoption tax credit audit report)
+- Named adoption agencies: Gladney, American Adoptions, Holt International, CCAI, Spence-Chapin, and others
