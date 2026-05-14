@@ -54,7 +54,6 @@ export function SiteFooter() {
               <p className="font-medium text-ink">Site</p>
               <div className="space-y-1.5">
                 <Link href="/about" className="block text-warm-600 hover:text-ink">About</Link>
-                <Link href="/journal" className="block text-warm-600 hover:text-ink">Journal</Link>
                 <Link href="/contact" className="block text-warm-600 hover:text-ink">Contact</Link>
                 <Link href="/privacy" className="block text-warm-600 hover:text-ink">Privacy</Link>
                 <Link href="/terms" className="block text-warm-600 hover:text-ink">Terms</Link>
