@@ -94,10 +94,9 @@ const referenceLinks = [
 export default function Home() {
   return (
     <>
-      <section className="overflow-hidden px-6 pb-14 pt-20 sm:pb-20 sm:pt-28">
-          <div className="mx-auto max-w-7xl">
-            <div className="grid items-center gap-12 lg:grid-cols-[1fr_480px] lg:gap-16">
-              <div>
+      <section className="px-6 pb-16 pt-20 sm:pb-24 sm:pt-32">
+          <div className="mx-auto max-w-6xl">
+            <div>
                 <h1 className="font-serif text-[2.75rem] leading-[1.1] tracking-tight text-ink sm:text-5xl sm:leading-[1.08]">
                   Adoption is one of the most overwhelming research projects of
                   your life.
@@ -128,18 +127,6 @@ export default function Home() {
                   sell your information.
                 </p>
               </div>
-
-              <div className="relative hidden h-[480px] overflow-hidden rounded-2xl lg:block">
-                <Image
-                  src="/images/ta-focando-LOuffSFpWQI-unsplash.jpg"
-                  alt="Family silhouette at golden sunset"
-                  fill
-                  priority
-                  className="object-cover"
-                  sizes="480px"
-                />
-              </div>
-            </div>
           </div>
         </section>
 

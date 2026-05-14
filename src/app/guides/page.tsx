@@ -50,6 +50,7 @@ function GuideCard({ guide }: { guide: GuideMeta }) {
             alt={guide.imageAlt ?? ""}
             fill
             className="object-cover transition duration-300 group-hover:scale-105"
+            style={{ objectPosition: guide.imageFocus ?? "center" }}
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
         </div>
@@ -73,7 +74,7 @@ export default function GuidesIndexPage() {
   return (
     <>
       <header className="border-b border-warm-300/40 bg-cream-100 px-6 py-16 sm:py-20">
-        <div className="mx-auto max-w-4xl">
+        <div className="mx-auto max-w-6xl">
           <nav className="text-sm text-warm-500">
             <Link href="/" className="hover:text-ink">Home</Link>
             <span className="px-2">/</span>
