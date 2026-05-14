@@ -64,14 +64,6 @@ export default function AboutPage() {
         </div>
       </div>
 
-      <div className="mt-12 border-t border-warm-300/40 pt-8">
-        <Link
-          href="/journal"
-          className="text-sm font-medium text-teal-600 hover:text-teal-700"
-        >
-          Read the journal — what adoption feels like from the inside →
-        </Link>
-      </div>
 
       <div className="mt-16 border-t border-warm-300/40 pt-10">
         <h2 className="font-serif text-2xl tracking-tight text-ink">
