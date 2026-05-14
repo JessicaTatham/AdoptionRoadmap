@@ -102,9 +102,10 @@ export default function Home() {
                   your life.
                 </h1>
                 <p className="mt-7 max-w-2xl text-xl leading-relaxed text-warm-700">
-                  Costs, timelines, the actual process, grants, what open
-                  adoption means in practice, and everything the agency brochures
-                  leave out. A roadmap for a process that needs one.
+                  Adoption doesn&rsquo;t come with a map. We made one.
+                  Every path explained, costs broken down, the full
+                  process, and everything you need to actually get
+                  through it.
                 </p>
 
                 <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
