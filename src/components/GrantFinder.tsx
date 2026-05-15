@@ -78,6 +78,7 @@ export function GrantFinder() {
   const [copied, setCopied] = useState<string | null>(null);
 
   const [intake, setIntake] = useState<Partial<GrantIntake>>({});
+  const [email, setEmail] = useState("");
 
   function set<K extends keyof GrantIntake>(key: K, value: GrantIntake[K]) {
     setIntake((prev) => ({ ...prev, [key]: value }));
@@ -90,7 +91,7 @@ export function GrantFinder() {
       const res = await fetch("/api/grant-finder", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ intake }),
+        body: JSON.stringify({ intake, email }),
       });
       const data = await res.json();
       if (!res.ok) throw new Error(data.error || "Something went wrong.");
@@ -449,6 +450,22 @@ export function GrantFinder() {
             />
           </div>
 
+          <div>
+            <label className="block text-sm font-medium text-ink">
+              Your email
+            </label>
+            <p className="mt-1 text-xs text-warm-500">
+              We&rsquo;ll send you your grant results so you can access them later. No spam.
+            </p>
+            <input
+              type="email"
+              value={email}
+              onChange={(e) => setEmail(e.target.value)}
+              placeholder="you@example.com"
+              className="mt-2 w-full rounded-lg border border-stone-400/60 px-4 py-3 text-sm text-ink placeholder:text-warm-400 focus:border-ink focus:outline-none"
+            />
+          </div>
+
           {error && (
             <p className="rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">
               {error}
@@ -460,7 +477,7 @@ export function GrantFinder() {
               Back
             </button>
             <button
-              disabled={!intake.whyAdopting || intake.whyAdopting.length < 10 || loading}
+              disabled={!intake.whyAdopting || intake.whyAdopting.length < 10 || !email.includes("@") || loading}
               onClick={submit}
               className="flex-1 rounded-full bg-terracotta-500 px-6 py-3 text-sm font-medium text-cream-50 transition hover:bg-terracotta-600 disabled:opacity-40"
             >

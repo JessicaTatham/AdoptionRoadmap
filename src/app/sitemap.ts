@@ -45,7 +45,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const core = [
     { url: `${SITE_URL}/`,                priority: 1.0, changeFrequency: "weekly" as const },
     { url: `${SITE_URL}/guides`,          priority: 0.9, changeFrequency: "weekly" as const },
-    { url: `${SITE_URL}/start`,           priority: 0.9, changeFrequency: "monthly" as const },
+    { url: `${SITE_URL}/start`,            priority: 0.9, changeFrequency: "monthly" as const },
+    { url: `${SITE_URL}/cost-calculator`, priority: 0.9, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/grant-finder`,    priority: 0.8, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/profile-book`,    priority: 0.8, changeFrequency: "monthly" as const },
     { url: `${SITE_URL}/journal`,         priority: 0.7, changeFrequency: "weekly" as const },

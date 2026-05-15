@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { MobileNav } from "@/components/MobileNav";
 
 export function SiteHeader() {
   return (
@@ -21,7 +22,11 @@ export function SiteHeader() {
           </span>
         </Link>
 
-        <div className="flex items-center gap-1">
+        {/* Mobile nav toggle */}
+        <MobileNav />
+
+        {/* Desktop nav */}
+        <div className="hidden items-center gap-1 sm:flex">
           <Link
             href="/guides"
             className="rounded-full px-4 py-2 text-sm text-warm-700 transition hover:bg-cream-200 hover:text-ink"
@@ -46,7 +51,7 @@ export function SiteHeader() {
           >
             Find your path
           </Link>
-        </div>
+        </div>{/* end desktop nav */}
       </nav>
     </header>
   );

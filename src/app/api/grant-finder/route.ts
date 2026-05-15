@@ -3,6 +3,7 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getAnthropicClient } from "@/lib/anthropic";
+import { addContactToLoops } from "@/lib/loops";
 import {
   GrantIntakeSchema,
   GrantFinderOutputSchema,
@@ -21,7 +22,7 @@ export async function POST(req: Request) {
   }
 
   const parsed = z
-    .object({ intake: GrantIntakeSchema })
+    .object({ intake: GrantIntakeSchema, email: z.string().email().optional() })
     .safeParse(body);
 
   if (!parsed.success) {
@@ -31,7 +32,10 @@ export async function POST(req: Request) {
     );
   }
 
-  const { intake } = parsed.data;
+  const { intake, email } = parsed.data;
+  if (email) {
+    addContactToLoops(email, "grant-finder completion").catch(() => {});
+  }
   const qualifyingGrants = getQualifyingGrants(intake);
 
   if (qualifyingGrants.length === 0) {
